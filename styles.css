@@ -34,6 +34,16 @@
 @media(max-width:620px){.identity-inner{gap:12px;min-height:0;padding:20px 0}.identity-label{flex:0 0 100%;max-width:none;text-align:center}.identity-inner img{height:36px}.identity-inner a:first-of-type img{height:34px}.identity-plus{font-size:1.1rem}.council-quote{margin-top:32px;padding:22px}.council-quote p{font-size:.9rem}.resources-grid{grid-template-columns:1fr}.resource-card{min-height:0}.stack-logo img{width:190px}}
 
 /* Conference presentations */
+/* EPIK8S video overview */
+.epik8s-video{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:32px;margin-top:42px;padding:18px;background:#fff;border:1px solid #bfdad0;border-radius:12px;box-shadow:0 12px 30px #092b2b0d}
+.epik8s-video-preview{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:7px;background:#0a252d}
+.epik8s-video-preview img{display:block;width:100%;height:100%;object-fit:cover}
+.epik8s-video-play{position:absolute;top:50%;left:50%;display:grid;place-items:center;width:68px;height:48px;transform:translate(-50%,-50%);border-radius:13px;background:#e51b23;color:white;font-size:1.35rem;line-height:1;box-shadow:0 5px 18px #0005}
+.epik8s-video-preview:hover .epik8s-video-play,.epik8s-video-preview:focus-visible .epik8s-video-play{background:#bc1119}
+.epik8s-video-copy{padding:10px 24px 10px 0}
+.epik8s-video-copy h3{font-size:clamp(1.7rem,2.7vw,2.8rem);margin:14px 0}
+.epik8s-video-copy p{color:var(--muted);max-width:480px;margin-bottom:16px}
+@media(max-width:720px){.epik8s-video{grid-template-columns:1fr;gap:18px;padding:12px}.epik8s-video-copy{padding:8px 10px 14px}}
 .talks-section{margin-top:64px;padding-top:42px;border-top:1px solid var(--line)}
 .talks-heading h3{font-size:clamp(1.9rem,3.2vw,3rem);margin:12px 0}
 .talks-heading p{color:var(--muted);max-width:720px;margin:0}
